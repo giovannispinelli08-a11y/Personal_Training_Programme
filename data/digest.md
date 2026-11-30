@@ -1,9 +1,9 @@
-# Digest — 2026-11-29
+# Digest — 2026-11-30
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 9
+- Giorni dall'ultima corsa: 10
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
 - Ultimi 28 giorni: 5 corse, 32.2 km, 201 min
 - Lungo più lungo (28gg): 10.0 km
@@ -13,19 +13,18 @@
 
 | Settimana | Piano min | Reale min | % | Lungo piano | Lungo reale |
 |---|---|---|---|---|---|
-| 2026-11-02 | 130 | 64 | 49% | 55 | 64 |
 | 2026-11-09 | 138 | 64 | 47% | 60 | 34 |
 | 2026-11-16 | 96 | 73 | 76% | 42 | 46 |
 | 2026-11-23 | 157 | 0 | 0% | 70 | 0 |
+| 2026-11-30 | 90 | 0 | 0% | 0 | 0 |
 
-## In programma (settimana dal 2026-11-30)
+## In programma (settimana dal 2026-12-07)
 
-- 2026-12-01 · facile 30' — FC 136-156
-- 2026-12-02 · potenziamento 20'
-- 2026-12-03 · facile 30' — FC 136-156
-- 2026-12-04 · mobilita 15'
-- 2026-12-05 · facile_allunghi 30' — FC 136-156
-- 2026-12-06 · gara 
+- 2026-12-08 · facile 26' — FC 136-156
+- 2026-12-09 · potenziamento 20'
+- 2026-12-10 · tempo 38' — FC 156-170
+- 2026-12-12 · facile 26' — FC 136-156
+- 2026-12-13 · lungo 80' — FC 136-156
 
 ## Efficienza aerobica
 
@@ -51,4 +50,5 @@ Trend ultime 3 vs 3 precedenti: +2.2%
 
 ## Segnalazioni
 
-- Nessuna anomalia.
+- Ferm* da 10 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.
