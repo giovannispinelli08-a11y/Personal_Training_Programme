@@ -1,9 +1,9 @@
-# Digest — 2026-12-01
+# Digest — 2026-12-03
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 11
+- Giorni dall'ultima corsa: 13
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
 - Ultimi 28 giorni: 5 corse, 32.2 km, 201 min
 - Lungo più lungo (28gg): 10.0 km
@@ -46,9 +46,8 @@ Trend ultime 3 vs 3 precedenti: +2.2%
 ## Altro carico (28 giorni)
 
 - Hike: 60 min, carico 9
-- VirtualRun: 22 min, carico 29
 
 ## Segnalazioni
 
-- Ferm* da 11 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Ferm* da 13 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
 - Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.

@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-01",
+ "generato": "2026-12-03",
  "zone": [
   "Z1",
   "Z2",
@@ -30,14 +30,14 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-01",
+  "data": "2026-12-03",
   "prontezza": null,
   "livello": null,
   "ieri": 68,
   "componenti": {
    "carico": {
-    "rapporto": 0.29,
-    "tsb": 5.5,
+    "rapporto": 0.23,
+    "tsb": 5.7,
     "punti": 85,
     "peso": 0.2
    }
@@ -55,42 +55,6 @@
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-04",
-   "hrv": null,
-   "hrv7": null,
-   "hrv_banda": [
-    77,
-    88
-   ],
-   "rhr": 49.0,
-   "rhr_base": 47.6,
-   "sonno_h": 7.25,
-   "sonno_score": 70.0,
-   "prontezza": 72,
-   "ctl": 2.7,
-   "atl": 1.7,
-   "tsb": 1.0,
-   "load": 0.0
-  },
-  {
-   "data": "2026-08-05",
-   "hrv": null,
-   "hrv7": null,
-   "hrv_banda": [
-    77,
-    88
-   ],
-   "rhr": 47.0,
-   "rhr_base": 47.7,
-   "sonno_h": 8.33,
-   "sonno_score": 94.0,
-   "prontezza": 87,
-   "ctl": 2.6,
-   "atl": 1.5,
-   "tsb": 1.2,
-   "load": 0.0
-  },
   {
    "data": "2026-08-06",
    "hrv": 71.0,
@@ -2214,6 +2178,42 @@
    "atl": 2.3,
    "tsb": 5.5,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-02",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    89,
+    102
+   ],
+   "rhr": null,
+   "rhr_base": 45.5,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 7.7,
+   "atl": 2.0,
+   "tsb": 5.7,
+   "load": 0.0
+  },
+  {
+   "data": "2026-12-03",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    89,
+    102
+   ],
+   "rhr": null,
+   "rhr_base": 45.6,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 7.5,
+   "atl": 1.7,
+   "tsb": 5.7,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3249,7 +3249,7 @@
     "pace_s": 372
    },
    {
-    "data": "2026-12-01",
+    "data": "2026-12-03",
     "pace_s": 372
    }
   ],
