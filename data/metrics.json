@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-05",
+ "generato": "2026-12-06",
  "zone": [
   "Z1",
   "Z2",
@@ -30,13 +30,13 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "prontezza": null,
   "livello": null,
   "ieri": 68,
   "componenti": {
    "carico": {
-    "rapporto": 0.13,
+    "rapporto": 0.12,
     "tsb": 5.8,
     "punti": 85,
     "peso": 0.2
@@ -44,35 +44,17 @@
   },
   "hrv_settimana": null,
   "seduta": {
-   "tipo": "facile_allunghi",
+   "tipo": "gara",
    "disciplina": "corsa",
-   "minuti": "30",
-   "fc_min": "136",
-   "fc_max": "156",
-   "note": "5x100m in scioltezza a fine seduta, recupero camminando"
+   "minuti": "",
+   "fc_min": "",
+   "fc_max": "",
+   "note": "Test 5 km — modalita: test"
   },
   "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-08",
-   "hrv": 91.0,
-   "hrv7": 86,
-   "hrv_banda": [
-    77,
-    88
-   ],
-   "rhr": 46.0,
-   "rhr_base": 47.4,
-   "sonno_h": 3.33,
-   "sonno_score": 38.0,
-   "prontezza": 67,
-   "ctl": 2.5,
-   "atl": 1.0,
-   "tsb": 1.5,
-   "load": 0.0
-  },
   {
    "data": "2026-08-09",
    "hrv": null,
@@ -2214,6 +2196,24 @@
    "atl": 0.9,
    "tsb": 5.8,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-06",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    88,
+    102
+   ],
+   "rhr": null,
+   "rhr_base": 45.4,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 6.5,
+   "atl": 0.8,
+   "tsb": 5.8,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3249,7 +3249,7 @@
     "pace_s": 372
    },
    {
-    "data": "2026-12-05",
+    "data": "2026-12-06",
     "pace_s": 372
    }
   ],
@@ -3443,7 +3443,7 @@
   "mezza_teorica": "1:28:29",
   "mezza_teorica_s": 5309,
   "polarizzazione_28": 76,
-  "decoupling_medio_28": 3.2,
-  "cadenza_media_28": 157.0
+  "decoupling_medio_28": 7.1,
+  "cadenza_media_28": 158.0
  }
 }
