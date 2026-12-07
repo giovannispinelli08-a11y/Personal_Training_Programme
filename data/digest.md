@@ -1,9 +1,9 @@
-# Digest — 2026-12-06
+# Digest — 2026-12-07
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 16
+- Giorni dall'ultima corsa: 17
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
 - Ultimi 28 giorni: 4 corse, 22.1 km, 137 min
 - Lungo più lungo (28gg): 7.1 km
@@ -13,18 +13,18 @@
 
 | Settimana | Piano min | Reale min | % | Lungo piano | Lungo reale |
 |---|---|---|---|---|---|
-| 2026-11-09 | 138 | 64 | 47% | 60 | 34 |
 | 2026-11-16 | 96 | 73 | 76% | 42 | 46 |
 | 2026-11-23 | 157 | 0 | 0% | 70 | 0 |
 | 2026-11-30 | 90 | 0 | 0% | 0 | 0 |
+| 2026-12-07 | 170 | 0 | 0% | 80 | 0 |
 
-## In programma (settimana dal 2026-12-07)
+## In programma (settimana dal 2026-12-14)
 
-- 2026-12-08 · facile 26' — FC 136-156
-- 2026-12-09 · potenziamento 20'
-- 2026-12-10 · tempo 38' — FC 156-170
-- 2026-12-12 · facile 26' — FC 136-156
-- 2026-12-13 · lungo 80' — FC 136-156
+- 2026-12-15 · facile 18' — FC 136-156
+- 2026-12-16 · potenziamento 20'
+- 2026-12-17 · tempo 26' — FC 156-170
+- 2026-12-19 · facile 18' — FC 136-156
+- 2026-12-20 · lungo 55' — FC 136-156
 
 ## Efficienza aerobica
 
@@ -43,11 +43,7 @@ Velocità corretta per pendenza divisa per battito (×1000). Sale = stesso costo
 
 Trend ultime 3 vs 3 precedenti: +2.2%
 
-## Altro carico (28 giorni)
-
-- Hike: 60 min, carico 9
-
 ## Segnalazioni
 
-- Ferm* da 16 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Ferm* da 17 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
 - Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.
