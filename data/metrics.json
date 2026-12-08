@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-07",
+ "generato": "2026-12-08",
  "zone": [
   "Z1",
   "Z2",
@@ -30,42 +30,31 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "prontezza": null,
   "livello": null,
   "ieri": 68,
   "componenti": {
    "carico": {
-    "rapporto": 0.1,
-    "tsb": 5.7,
+    "rapporto": 0.09,
+    "tsb": 5.6,
     "punti": 85,
     "peso": 0.2
    }
   },
   "hrv_settimana": null,
-  "seduta": null,
+  "seduta": {
+   "tipo": "facile",
+   "disciplina": "corsa",
+   "minuti": "26",
+   "fc_min": "136",
+   "fc_max": "156",
+   "note": ""
+  },
   "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-10",
-   "hrv": null,
-   "hrv7": 86,
-   "hrv_banda": [
-    79,
-    89
-   ],
-   "rhr": 42.0,
-   "rhr_base": 47.4,
-   "sonno_h": null,
-   "sonno_score": null,
-   "prontezza": 99,
-   "ctl": 2.3,
-   "atl": 0.7,
-   "tsb": 1.6,
-   "load": 0.0
-  },
   {
    "data": "2026-08-11",
    "hrv": 78.0,
@@ -2207,6 +2196,24 @@
    "atl": 0.7,
    "tsb": 5.7,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-08",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    88,
+    102
+   ],
+   "rhr": null,
+   "rhr_base": 45.2,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 6.2,
+   "atl": 0.6,
+   "tsb": 5.6,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3242,7 +3249,7 @@
     "pace_s": 372
    },
    {
-    "data": "2026-12-07",
+    "data": "2026-12-08",
     "pace_s": 372
    }
   ],
