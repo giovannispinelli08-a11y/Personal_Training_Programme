@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-13",
+ "generato": "2026-12-14",
  "zone": [
   "Z1",
   "Z2",
@@ -30,49 +30,24 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "prontezza": null,
   "livello": null,
   "ieri": 68,
   "componenti": {
    "carico": {
-    "rapporto": 0.07,
-    "tsb": 5.5,
+    "rapporto": 0.06,
+    "tsb": 5.4,
     "punti": 85,
     "peso": 0.2
    }
   },
   "hrv_settimana": null,
-  "seduta": {
-   "tipo": "lungo",
-   "disciplina": "corsa",
-   "minuti": "80",
-   "fc_min": "136",
-   "fc_max": "156",
-   "note": "tenere la FC nella metà bassa della zona"
-  },
+  "seduta": null,
   "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-16",
-   "hrv": 104.0,
-   "hrv7": 98,
-   "hrv_banda": [
-    80,
-    92
-   ],
-   "rhr": 43.0,
-   "rhr_base": 46.6,
-   "sonno_h": 8.18,
-   "sonno_score": 89.0,
-   "prontezza": 91,
-   "ctl": 4.4,
-   "atl": 13.7,
-   "tsb": -9.3,
-   "load": 101.0
-  },
   {
    "data": "2026-08-17",
    "hrv": 74.0,
@@ -2214,25 +2189,27 @@
    "atl": 0.4,
    "tsb": 5.5,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-14",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    87,
+    101
+   ],
+   "rhr": null,
+   "rhr_base": 45.6,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 5.8,
+   "atl": 0.4,
+   "tsb": 5.4,
+   "load": 0.0
   }
  ],
  "settimane": [
-  {
-   "lun": "2026-08-24",
-   "corse": 1,
-   "min_corsa": 32,
-   "km": 4.9,
-   "zone_min": [
-    8,
-    13,
-    11,
-    0,
-    0
-   ],
-   "load_tot": 28,
-   "monotonia": 0.38,
-   "strain": 11
-  },
   {
    "lun": "2026-08-31",
    "corse": 2,
@@ -2459,6 +2436,22 @@
   },
   {
    "lun": "2026-12-07",
+   "corse": 0,
+   "min_corsa": 0,
+   "km": 0,
+   "zone_min": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "load_tot": 0,
+   "monotonia": null,
+   "strain": null
+  },
+  {
+   "lun": "2026-12-14",
    "corse": 0,
    "min_corsa": 0,
    "km": 0,
@@ -3201,10 +3194,6 @@
   "ritmo_a_fc_s": 366,
   "ritmo_a_fc_storia": [
    {
-    "data": "2026-09-20",
-    "pace_s": 390
-   },
-   {
     "data": "2026-09-27",
     "pace_s": 393
    },
@@ -3250,6 +3239,10 @@
    },
    {
     "data": "2026-12-13",
+    "pace_s": 366
+   },
+   {
+    "data": "2026-12-14",
     "pace_s": 366
    }
   ],
@@ -3442,7 +3435,7 @@
   ],
   "mezza_teorica": "1:28:29",
   "mezza_teorica_s": 5309,
-  "polarizzazione_28": 68,
+  "polarizzazione_28": null,
   "decoupling_medio_28": 7.1,
   "cadenza_media_28": 157.0
  }
