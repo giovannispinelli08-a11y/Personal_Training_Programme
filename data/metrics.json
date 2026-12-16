@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-14",
+ "generato": "2026-12-16",
  "zone": [
   "Z1",
   "Z2",
@@ -30,60 +30,31 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-14",
+  "data": "2026-12-16",
   "prontezza": null,
   "livello": null,
   "ieri": 68,
   "componenti": {
    "carico": {
-    "rapporto": 0.06,
-    "tsb": 5.4,
+    "rapporto": 0.05,
+    "tsb": 5.2,
     "punti": 85,
     "peso": 0.2
    }
   },
   "hrv_settimana": null,
-  "seduta": null,
+  "seduta": {
+   "tipo": "potenziamento",
+   "disciplina": "supporto",
+   "minuti": "20",
+   "fc_min": "",
+   "fc_max": "",
+   "note": "calf raise: due gambe, poi gamba singola, poi con carico"
+  },
   "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-17",
-   "hrv": 74.0,
-   "hrv7": 94,
-   "hrv_banda": [
-    81,
-    93
-   ],
-   "rhr": 48.0,
-   "rhr_base": 46.4,
-   "sonno_h": 7.68,
-   "sonno_score": 67.0,
-   "prontezza": 65,
-   "ctl": 4.3,
-   "atl": 11.9,
-   "tsb": -7.6,
-   "load": 0.0
-  },
-  {
-   "data": "2026-08-18",
-   "hrv": 89.0,
-   "hrv7": 96,
-   "hrv_banda": [
-    80,
-    93
-   ],
-   "rhr": 46.0,
-   "rhr_base": 46.5,
-   "sonno_h": 7.28,
-   "sonno_score": 83.0,
-   "prontezza": 77,
-   "ctl": 4.2,
-   "atl": 10.3,
-   "tsb": -6.1,
-   "load": 0.0
-  },
   {
    "data": "2026-08-19",
    "hrv": 109.0,
@@ -2207,6 +2178,42 @@
    "atl": 0.4,
    "tsb": 5.4,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-15",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    88,
+    101
+   ],
+   "rhr": null,
+   "rhr_base": null,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 5.6,
+   "atl": 0.3,
+   "tsb": 5.3,
+   "load": 0.0
+  },
+  {
+   "data": "2026-12-16",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    87,
+    101
+   ],
+   "rhr": null,
+   "rhr_base": null,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 5.5,
+   "atl": 0.3,
+   "tsb": 5.2,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3242,7 +3249,7 @@
     "pace_s": 366
    },
    {
-    "data": "2026-12-14",
+    "data": "2026-12-16",
     "pace_s": 366
    }
   ],
@@ -3436,7 +3443,7 @@
   "mezza_teorica": "1:28:29",
   "mezza_teorica_s": 5309,
   "polarizzazione_28": null,
-  "decoupling_medio_28": 7.1,
-  "cadenza_media_28": 157.0
+  "decoupling_medio_28": null,
+  "cadenza_media_28": 156.0
  }
 }

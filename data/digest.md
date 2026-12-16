@@ -1,12 +1,12 @@
-# Digest — 2026-12-14
+# Digest — 2026-12-16
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 24
+- Giorni dall'ultima corsa: 26
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
-- Ultimi 28 giorni: 2 corse, 11.9 km, 73 min
-- Lungo più lungo (28gg): 7.1 km
+- Ultimi 28 giorni: 1 corse, 4.8 km, 27 min
+- Lungo più lungo (28gg): 4.8 km
 - Carico: CTL 10.2 / ATL 11.1 (rapporto 1.09)
 
 ## Piano vs reale (ultime 4 settimane)
@@ -45,5 +45,5 @@ Trend ultime 3 vs 3 precedenti: +2.2%
 
 ## Segnalazioni
 
-- Ferm* da 24 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Ferm* da 26 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
 - Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.
