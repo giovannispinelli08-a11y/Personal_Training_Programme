@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-16",
+ "generato": "2026-12-17",
  "zone": [
   "Z1",
   "Z2",
@@ -30,49 +30,31 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "prontezza": null,
   "livello": null,
   "ieri": 68,
   "componenti": {
    "carico": {
-    "rapporto": 0.05,
-    "tsb": 5.2,
+    "rapporto": 0.04,
+    "tsb": 5.1,
     "punti": 85,
     "peso": 0.2
    }
   },
   "hrv_settimana": null,
   "seduta": {
-   "tipo": "potenziamento",
-   "disciplina": "supporto",
-   "minuti": "20",
-   "fc_min": "",
-   "fc_max": "",
-   "note": "calf raise: due gambe, poi gamba singola, poi con carico"
+   "tipo": "tempo",
+   "disciplina": "corsa",
+   "minuti": "26",
+   "fc_min": "156",
+   "fc_max": "170",
+   "note": "blocco continuo in Z3 dentro una seduta con riscaldamento e defaticamento"
   },
   "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-19",
-   "hrv": 109.0,
-   "hrv7": 97,
-   "hrv_banda": [
-    80,
-    93
-   ],
-   "rhr": 43.0,
-   "rhr_base": 46.6,
-   "sonno_h": 9.26,
-   "sonno_score": 93.0,
-   "prontezza": 93,
-   "ctl": 4.1,
-   "atl": 9.0,
-   "tsb": -4.9,
-   "load": 0.0
-  },
   {
    "data": "2026-08-20",
    "hrv": 118.0,
@@ -2214,6 +2196,24 @@
    "atl": 0.3,
    "tsb": 5.2,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-17",
+   "hrv": null,
+   "hrv7": null,
+   "hrv_banda": [
+    87,
+    102
+   ],
+   "rhr": null,
+   "rhr_base": null,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 5.4,
+   "atl": 0.2,
+   "tsb": 5.1,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3249,7 +3249,7 @@
     "pace_s": 366
    },
    {
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "pace_s": 366
    }
   ],
