@@ -1,29 +1,38 @@
-# Digest — 2026-12-20
+# Digest — 2026-12-21
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 30
+- Giorni dall'ultima corsa: 31
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
 - Ultimi 28 giorni: 0 corse, 0.0 km, 0 min
 - Carico: CTL 10.2 / ATL 11.1 (rapporto 1.09)
+
+## Recupero
+
+- Prontezza oggi: 82/100 (verde)
+- HRV: 103 ms (baseline 96)
+- HRV media 7 giorni: 100 ms, banda normale 88-101 (normale)
+- FC a riposo: 46 bpm (-0.4 sulla media)
+- Sonno: 8.8 h
+- Consiglio: Giorno di riposo da piano. Recupero buono: una camminata o mobilità vanno benissimo.
 
 ## Piano vs reale (ultime 4 settimane)
 
 | Settimana | Piano min | Reale min | % | Lungo piano | Lungo reale |
 |---|---|---|---|---|---|
-| 2026-11-23 | 157 | 0 | 0% | 70 | 0 |
 | 2026-11-30 | 90 | 0 | 0% | 0 | 0 |
 | 2026-12-07 | 170 | 0 | 0% | 80 | 0 |
 | 2026-12-14 | 117 | 0 | 0% | 55 | 0 |
+| 2026-12-21 | 188 | 0 | 0% | 88 | 0 |
 
-## In programma (settimana dal 2026-12-21)
+## In programma (settimana dal 2026-12-28)
 
-- 2026-12-22 · facile 29' — FC 136-156
-- 2026-12-23 · potenziamento 20'
-- 2026-12-24 · tempo 42' — FC 156-170
-- 2026-12-26 · facile 29' — FC 136-156
-- 2026-12-27 · lungo 88' — FC 136-156
+- 2026-12-29 · facile 30' — FC 136-156
+- 2026-12-30 · potenziamento 20'
+- 2026-12-31 · tempo 44' — FC 156-170
+- 2027-01-02 · facile 30' — FC 136-156
+- 2027-01-03 · lungo 92' — FC 136-156
 
 ## Efficienza aerobica
 
@@ -44,5 +53,5 @@ Trend ultime 3 vs 3 precedenti: +2.2%
 
 ## Segnalazioni
 
-- Ferm* da 30 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Ferm* da 31 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
 - Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.
