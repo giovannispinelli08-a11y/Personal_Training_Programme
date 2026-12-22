@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-21",
+ "generato": "2026-12-22",
  "zone": [
   "Z1",
   "Z2",
@@ -30,64 +30,53 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-21",
-  "prontezza": 82,
+  "data": "2026-12-22",
+  "prontezza": 65,
   "livello": "verde",
   "ieri": 82,
   "componenti": {
    "hrv": {
-    "valore": 103.0,
+    "valore": 91.0,
     "baseline": 96.0,
-    "z": 0.53,
-    "punti": 78.0,
+    "z": -0.43,
+    "punti": 64.0,
     "peso": 0.35
    },
    "rhr": {
-    "valore": 46.0,
-    "baseline": 46.4,
-    "delta": -0.4,
-    "z": -0.17,
-    "punti": 73.0,
+    "valore": 49.0,
+    "baseline": 46.3,
+    "delta": 2.7,
+    "z": 1.16,
+    "punti": 53.0,
     "peso": 0.2
    },
    "sonno": {
-    "ore": 8.8,
-    "score": 88.0,
-    "punti": 94.0,
+    "ore": 6.7,
+    "score": 68.0,
+    "punti": 76.0,
     "peso": 0.25
    }
   },
   "hrv_settimana": {
-   "media7": 100,
+   "media7": 97,
    "banda": [
     88,
-    101
+    102
    ],
    "stato": "normale"
   },
-  "seduta": null,
-  "consiglio": "Giorno di riposo da piano. Recupero buono: una camminata o mobilità vanno benissimo.",
+  "seduta": {
+   "tipo": "facile",
+   "disciplina": "corsa",
+   "minuti": "29",
+   "fc_min": "136",
+   "fc_max": "156",
+   "note": ""
+  },
+  "consiglio": "Via libera: seduta come da piano.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-24",
-   "hrv": 104.0,
-   "hrv7": 110,
-   "hrv_banda": [
-    85,
-    100
-   ],
-   "rhr": 43.0,
-   "rhr_base": 45.4,
-   "sonno_h": 6.78,
-   "sonno_score": 82.0,
-   "prontezza": 67,
-   "ctl": 5.2,
-   "atl": 11.8,
-   "tsb": -6.6,
-   "load": 0.0
-  },
   {
    "data": "2026-08-25",
    "hrv": 126.0,
@@ -2229,6 +2218,24 @@
    "atl": 0.1,
    "tsb": 4.5,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-22",
+   "hrv": 91.0,
+   "hrv7": 97,
+   "hrv_banda": [
+    90,
+    103
+   ],
+   "rhr": 49.0,
+   "rhr_base": 46.3,
+   "sonno_h": 6.67,
+   "sonno_score": 68.0,
+   "prontezza": 65,
+   "ctl": 4.5,
+   "atl": 0.1,
+   "tsb": 4.4,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3264,7 +3271,7 @@
     "pace_s": 368
    },
    {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "pace_s": 368
    }
   ],

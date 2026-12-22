@@ -1,21 +1,21 @@
-# Digest — 2026-12-21
+# Digest — 2026-12-22
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 31
+- Giorni dall'ultima corsa: 32
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
 - Ultimi 28 giorni: 0 corse, 0.0 km, 0 min
 - Carico: CTL 10.2 / ATL 11.1 (rapporto 1.09)
 
 ## Recupero
 
-- Prontezza oggi: 82/100 (verde)
-- HRV: 103 ms (baseline 96)
-- HRV media 7 giorni: 100 ms, banda normale 88-101 (normale)
-- FC a riposo: 46 bpm (-0.4 sulla media)
-- Sonno: 8.8 h
-- Consiglio: Giorno di riposo da piano. Recupero buono: una camminata o mobilità vanno benissimo.
+- Prontezza oggi: 65/100 (verde)
+- HRV: 91 ms (baseline 96)
+- HRV media 7 giorni: 97 ms, banda normale 88-102 (normale)
+- FC a riposo: 49 bpm (+2.7 sulla media)
+- Sonno: 6.7 h
+- Consiglio: Via libera: seduta come da piano.
 
 ## Piano vs reale (ultime 4 settimane)
 
@@ -53,5 +53,5 @@ Trend ultime 3 vs 3 precedenti: +2.2%
 
 ## Segnalazioni
 
-- Ferm* da 31 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Ferm* da 32 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
 - Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.
