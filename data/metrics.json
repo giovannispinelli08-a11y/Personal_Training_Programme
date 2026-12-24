@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-23",
+ "generato": "2026-12-24",
  "zone": [
   "Z1",
   "Z2",
@@ -30,35 +30,35 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-23",
-  "prontezza": 64,
-  "livello": "giallo",
-  "ieri": 65,
+  "data": "2026-12-24",
+  "prontezza": 78,
+  "livello": "verde",
+  "ieri": 64,
   "componenti": {
    "hrv": {
-    "valore": 97.0,
-    "baseline": 96.0,
-    "z": 0.06,
-    "punti": 71.0,
+    "valore": 96.0,
+    "baseline": 97.0,
+    "z": -0.1,
+    "punti": 69.0,
     "peso": 0.35
    },
    "rhr": {
-    "valore": 48.0,
+    "valore": 46.0,
     "baseline": 46.4,
-    "delta": 1.6,
-    "z": 0.67,
-    "punti": 60.0,
+    "delta": -0.4,
+    "z": -0.17,
+    "punti": 73.0,
     "peso": 0.2
    },
    "sonno": {
-    "ore": 4.5,
-    "score": 60.0,
-    "punti": 58.0,
+    "ore": 10.1,
+    "score": 91.0,
+    "punti": 96.0,
     "peso": 0.25
    }
   },
   "hrv_settimana": {
-   "media7": 97,
+   "media7": 98,
    "banda": [
     89,
     103
@@ -66,37 +66,17 @@
    "stato": "normale"
   },
   "seduta": {
-   "tipo": "potenziamento",
-   "disciplina": "supporto",
-   "minuti": "20",
-   "fc_min": "",
-   "fc_max": "",
-   "note": "calf raise: due gambe, poi gamba singola, poi con carico"
+   "tipo": "tempo",
+   "disciplina": "corsa",
+   "minuti": "42",
+   "fc_min": "156",
+   "fc_max": "170",
+   "note": "blocco continuo in Z3 dentro una seduta con riscaldamento e defaticamento"
   },
-  "consiglio": "Seduta di supporto come da piano, senza aggiungere corsa.",
-  "note": [
-   "Solo 4.5 ore di sonno."
-  ]
+  "consiglio": "Via libera: seduta come da piano.",
+  "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-26",
-   "hrv": 87.0,
-   "hrv7": 112,
-   "hrv_banda": [
-    86,
-    102
-   ],
-   "rhr": 44.0,
-   "rhr_base": 45.0,
-   "sonno_h": 6.97,
-   "sonno_score": 73.0,
-   "prontezza": 72,
-   "ctl": 5.0,
-   "atl": 8.8,
-   "tsb": -3.9,
-   "load": 0.0
-  },
   {
    "data": "2026-08-27",
    "hrv": null,
@@ -2238,6 +2218,24 @@
    "atl": 0.1,
    "tsb": 4.3,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-24",
+   "hrv": 96.0,
+   "hrv7": 98,
+   "hrv_banda": [
+    91,
+    103
+   ],
+   "rhr": 46.0,
+   "rhr_base": 46.4,
+   "sonno_h": 10.12,
+   "sonno_score": 91.0,
+   "prontezza": 78,
+   "ctl": 4.3,
+   "atl": 0.1,
+   "tsb": 4.2,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3273,7 +3271,7 @@
     "pace_s": 368
    },
    {
-    "data": "2026-12-23",
+    "data": "2026-12-24",
     "pace_s": null
    }
   ],
