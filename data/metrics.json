@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-24",
+ "generato": "2026-12-25",
  "zone": [
   "Z1",
   "Z2",
@@ -30,71 +30,48 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-24",
-  "prontezza": 78,
-  "livello": "verde",
-  "ieri": 64,
+  "data": "2026-12-25",
+  "prontezza": 62,
+  "livello": "giallo",
+  "ieri": 78,
   "componenti": {
    "hrv": {
-    "valore": 96.0,
-    "baseline": 97.0,
-    "z": -0.1,
-    "punti": 69.0,
+    "valore": 91.0,
+    "baseline": 98.0,
+    "z": -0.65,
+    "punti": 60.0,
     "peso": 0.35
    },
    "rhr": {
     "valore": 46.0,
-    "baseline": 46.4,
-    "delta": -0.4,
-    "z": -0.17,
+    "baseline": 46.5,
+    "delta": -0.5,
+    "z": -0.22,
     "punti": 73.0,
     "peso": 0.2
    },
    "sonno": {
-    "ore": 10.1,
-    "score": 91.0,
-    "punti": 96.0,
+    "ore": 4.4,
+    "score": 55.0,
+    "punti": 55.0,
     "peso": 0.25
    }
   },
   "hrv_settimana": {
-   "media7": 98,
+   "media7": 97,
    "banda": [
     89,
-    103
+    102
    ],
    "stato": "normale"
   },
-  "seduta": {
-   "tipo": "tempo",
-   "disciplina": "corsa",
-   "minuti": "42",
-   "fc_min": "156",
-   "fc_max": "170",
-   "note": "blocco continuo in Z3 dentro una seduta con riscaldamento e defaticamento"
-  },
-  "consiglio": "Via libera: seduta come da piano.",
-  "note": []
+  "seduta": null,
+  "consiglio": "Giorno di riposo da piano: sfruttalo davvero.",
+  "note": [
+   "Solo 4.4 ore di sonno."
+  ]
  },
  "giornaliero": [
-  {
-   "data": "2026-08-27",
-   "hrv": null,
-   "hrv7": 111,
-   "hrv_banda": [
-    86,
-    102
-   ],
-   "rhr": 45.0,
-   "rhr_base": 44.5,
-   "sonno_h": null,
-   "sonno_score": null,
-   "prontezza": 67,
-   "ctl": 4.9,
-   "atl": 7.7,
-   "tsb": -2.8,
-   "load": 0.0
-  },
   {
    "data": "2026-08-28",
    "hrv": 86.0,
@@ -2236,6 +2213,24 @@
    "atl": 0.1,
    "tsb": 4.2,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-25",
+   "hrv": 91.0,
+   "hrv7": 97,
+   "hrv_banda": [
+    93,
+    104
+   ],
+   "rhr": 46.0,
+   "rhr_base": 46.5,
+   "sonno_h": 4.37,
+   "sonno_score": 55.0,
+   "prontezza": 62,
+   "ctl": 4.2,
+   "atl": 0.1,
+   "tsb": 4.1,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3271,7 +3266,7 @@
     "pace_s": 368
    },
    {
-    "data": "2026-12-24",
+    "data": "2026-12-25",
     "pace_s": null
    }
   ],
