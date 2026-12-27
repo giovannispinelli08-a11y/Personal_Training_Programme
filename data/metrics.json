@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-26",
+ "generato": "2026-12-27",
  "zone": [
   "Z1",
   "Z2",
@@ -30,13 +30,35 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-26",
-  "prontezza": null,
-  "livello": null,
-  "ieri": 62,
-  "componenti": {},
+  "data": "2026-12-27",
+  "prontezza": 54,
+  "livello": "giallo",
+  "ieri": 39,
+  "componenti": {
+   "hrv": {
+    "valore": 83.0,
+    "baseline": 98.0,
+    "z": -1.45,
+    "punti": 48.0,
+    "peso": 0.35
+   },
+   "rhr": {
+    "valore": 48.0,
+    "baseline": 46.8,
+    "delta": 1.2,
+    "z": 0.58,
+    "punti": 61.0,
+    "peso": 0.2
+   },
+   "sonno": {
+    "ore": 4.5,
+    "score": 58.0,
+    "punti": 57.0,
+    "peso": 0.25
+   }
+  },
   "hrv_settimana": {
-   "media7": 97,
+   "media7": 93,
    "banda": [
     89,
     102
@@ -44,35 +66,19 @@
    "stato": "normale"
   },
   "seduta": {
-   "tipo": "facile",
+   "tipo": "lungo",
    "disciplina": "corsa",
-   "minuti": "29",
+   "minuti": "88",
    "fc_min": "136",
    "fc_max": "156",
-   "note": ""
+   "note": "tenere la FC nella metà bassa della zona"
   },
-  "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
-  "note": []
+  "consiglio": "Recupero parziale: seduta facile ma accorciata, circa 66′, FC nella parte bassa della Z2.",
+  "note": [
+   "Solo 4.5 ore di sonno."
+  ]
  },
  "giornaliero": [
-  {
-   "data": "2026-08-29",
-   "hrv": null,
-   "hrv7": 103,
-   "hrv_banda": [
-    87,
-    103
-   ],
-   "rhr": null,
-   "rhr_base": 44.4,
-   "sonno_h": null,
-   "sonno_score": null,
-   "prontezza": null,
-   "ctl": 4.6,
-   "atl": 5.8,
-   "tsb": -1.1,
-   "load": 0.0
-  },
   {
    "data": "2026-08-30",
    "hrv": null,
@@ -2205,14 +2211,32 @@
     92,
     103
    ],
-   "rhr": null,
+   "rhr": 51.0,
    "rhr_base": 46.4,
    "sonno_h": null,
    "sonno_score": null,
-   "prontezza": null,
+   "prontezza": 39,
    "ctl": 4.1,
    "atl": 0.0,
    "tsb": 4.0,
+   "load": 0.0
+  },
+  {
+   "data": "2026-12-27",
+   "hrv": 83.0,
+   "hrv7": 93,
+   "hrv_banda": [
+    92,
+    104
+   ],
+   "rhr": 48.0,
+   "rhr_base": 46.8,
+   "sonno_h": 4.55,
+   "sonno_score": 58.0,
+   "prontezza": 54,
+   "ctl": 4.0,
+   "atl": 0.0,
+   "tsb": 3.9,
    "load": 0.0
   }
  ],
@@ -3249,7 +3273,7 @@
     "pace_s": 368
    },
    {
-    "data": "2026-12-26",
+    "data": "2026-12-27",
     "pace_s": null
    }
   ],
@@ -3445,6 +3469,10 @@
    },
    {
     "data": "2026-12-22",
+    "vo2max": 52.0
+   },
+   {
+    "data": "2026-12-27",
     "vo2max": 52.0
    }
   ],
