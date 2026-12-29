@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-28",
+ "generato": "2026-12-29",
  "zone": [
   "Z1",
   "Z2",
@@ -30,64 +30,31 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-28",
-  "prontezza": 69,
-  "livello": "verde",
-  "ieri": 54,
-  "componenti": {
-   "hrv": {
-    "valore": 85.0,
-    "baseline": 98.0,
-    "z": -1.19,
-    "punti": 52.0,
-    "peso": 0.35
-   },
-   "rhr": {
-    "valore": 47.0,
-    "baseline": 46.9,
-    "delta": 0.1,
-    "z": 0.05,
-    "punti": 69.0,
-    "peso": 0.2
-   },
-   "sonno": {
-    "ore": 11.0,
-    "score": 86.0,
-    "punti": 93.0,
-    "peso": 0.25
-   }
-  },
+  "data": "2026-12-29",
+  "prontezza": null,
+  "livello": null,
+  "ieri": 69,
+  "componenti": {},
   "hrv_settimana": {
    "media7": 90,
    "banda": [
-    89,
+    90,
     103
    ],
    "stato": "normale"
   },
-  "seduta": null,
-  "consiglio": "Giorno di riposo da piano. Recupero buono: una camminata o mobilità vanno benissimo.",
+  "seduta": {
+   "tipo": "facile",
+   "disciplina": "corsa",
+   "minuti": "30",
+   "fc_min": "136",
+   "fc_max": "156",
+   "note": ""
+  },
+  "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-08-31",
-   "hrv": 105.0,
-   "hrv7": 100,
-   "hrv_banda": [
-    88,
-    103
-   ],
-   "rhr": 44.0,
-   "rhr_base": 44.4,
-   "sonno_h": 9.03,
-   "sonno_score": 91.0,
-   "prontezza": 75,
-   "ctl": 5.1,
-   "atl": 7.6,
-   "tsb": -2.5,
-   "load": 0.0
-  },
   {
    "data": "2026-09-01",
    "hrv": 107.0,
@@ -2229,6 +2196,24 @@
    "atl": 0.0,
    "tsb": 3.8,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-29",
+   "hrv": null,
+   "hrv7": 90,
+   "hrv_banda": [
+    92,
+    104
+   ],
+   "rhr": null,
+   "rhr_base": 46.9,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 3.8,
+   "atl": 0.0,
+   "tsb": 3.7,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3264,7 +3249,7 @@
     "pace_s": null
    },
    {
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "pace_s": null
    }
   ],
