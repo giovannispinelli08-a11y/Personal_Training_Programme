@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-29",
+ "generato": "2026-12-30",
  "zone": [
   "Z1",
   "Z2",
@@ -30,13 +30,35 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-29",
-  "prontezza": null,
-  "livello": null,
-  "ieri": 69,
-  "componenti": {},
+  "data": "2026-12-30",
+  "prontezza": 81,
+  "livello": "verde",
+  "ieri": 48,
+  "componenti": {
+   "hrv": {
+    "valore": 103.0,
+    "baseline": 98.0,
+    "z": 0.45,
+    "punti": 77.0,
+    "peso": 0.35
+   },
+   "rhr": {
+    "valore": 47.0,
+    "baseline": 47.1,
+    "delta": -0.1,
+    "z": -0.07,
+    "punti": 71.0,
+    "peso": 0.2
+   },
+   "sonno": {
+    "ore": 8.0,
+    "score": 92.0,
+    "punti": 96.0,
+    "peso": 0.25
+   }
+  },
   "hrv_settimana": {
-   "media7": 90,
+   "media7": 91,
    "banda": [
     90,
     103
@@ -44,35 +66,17 @@
    "stato": "normale"
   },
   "seduta": {
-   "tipo": "facile",
-   "disciplina": "corsa",
-   "minuti": "30",
-   "fc_min": "136",
-   "fc_max": "156",
-   "note": ""
+   "tipo": "potenziamento",
+   "disciplina": "supporto",
+   "minuti": "20",
+   "fc_min": "",
+   "fc_max": "",
+   "note": "calf raise: due gambe, poi gamba singola, poi con carico"
   },
-  "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
+  "consiglio": "Seduta di supporto come da piano.",
   "note": []
  },
  "giornaliero": [
-  {
-   "data": "2026-09-01",
-   "hrv": 107.0,
-   "hrv7": 96,
-   "hrv_banda": [
-    88,
-    104
-   ],
-   "rhr": 43.0,
-   "rhr_base": 44.3,
-   "sonno_h": 6.4,
-   "sonno_score": 80.0,
-   "prontezza": 79,
-   "ctl": 4.9,
-   "atl": 6.6,
-   "tsb": -1.6,
-   "load": 0.0
-  },
   {
    "data": "2026-09-02",
    "hrv": 95.0,
@@ -2205,12 +2209,30 @@
     92,
     104
    ],
-   "rhr": null,
+   "rhr": 50.0,
    "rhr_base": 46.9,
    "sonno_h": null,
    "sonno_score": null,
-   "prontezza": null,
+   "prontezza": 48,
    "ctl": 3.8,
+   "atl": 0.0,
+   "tsb": 3.7,
+   "load": 0.0
+  },
+  {
+   "data": "2026-12-30",
+   "hrv": 103.0,
+   "hrv7": 91,
+   "hrv_banda": [
+    92,
+    104
+   ],
+   "rhr": 47.0,
+   "rhr_base": 47.1,
+   "sonno_h": 7.98,
+   "sonno_score": 92.0,
+   "prontezza": 81,
+   "ctl": 3.7,
    "atl": 0.0,
    "tsb": 3.7,
    "load": 0.0
@@ -3249,7 +3271,7 @@
     "pace_s": null
    },
    {
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "pace_s": null
    }
   ],
