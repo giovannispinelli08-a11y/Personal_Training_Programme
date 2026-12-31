@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-30",
+ "generato": "2026-12-31",
  "zone": [
   "Z1",
   "Z2",
@@ -30,71 +30,33 @@
   ]
  ],
  "oggi": {
-  "data": "2026-12-30",
-  "prontezza": 81,
-  "livello": "verde",
-  "ieri": 48,
-  "componenti": {
-   "hrv": {
-    "valore": 103.0,
-    "baseline": 98.0,
-    "z": 0.45,
-    "punti": 77.0,
-    "peso": 0.35
-   },
-   "rhr": {
-    "valore": 47.0,
-    "baseline": 47.1,
-    "delta": -0.1,
-    "z": -0.07,
-    "punti": 71.0,
-    "peso": 0.2
-   },
-   "sonno": {
-    "ore": 8.0,
-    "score": 92.0,
-    "punti": 96.0,
-    "peso": 0.25
-   }
-  },
+  "data": "2026-12-31",
+  "prontezza": null,
+  "livello": null,
+  "ieri": 81,
+  "componenti": {},
   "hrv_settimana": {
-   "media7": 91,
+   "media7": 90,
    "banda": [
-    90,
+    91,
     103
    ],
-   "stato": "normale"
+   "stato": "sotto"
   },
   "seduta": {
-   "tipo": "potenziamento",
-   "disciplina": "supporto",
-   "minuti": "20",
-   "fc_min": "",
-   "fc_max": "",
-   "note": "calf raise: due gambe, poi gamba singola, poi con carico"
+   "tipo": "tempo",
+   "disciplina": "corsa",
+   "minuti": "44",
+   "fc_min": "156",
+   "fc_max": "170",
+   "note": "blocco continuo in Z3 dentro una seduta con riscaldamento e defaticamento"
   },
-  "consiglio": "Seduta di supporto come da piano.",
-  "note": []
+  "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
+  "note": [
+   "HRV media della settimana sotto la tua banda normale: il recupero sta faticando da qualche giorno."
+  ]
  },
  "giornaliero": [
-  {
-   "data": "2026-09-02",
-   "hrv": 95.0,
-   "hrv7": 98,
-   "hrv_banda": [
-    88,
-    104
-   ],
-   "rhr": 45.0,
-   "rhr_base": 44.1,
-   "sonno_h": 8.23,
-   "sonno_score": 79.0,
-   "prontezza": 65,
-   "ctl": 5.4,
-   "atl": 9.0,
-   "tsb": -3.6,
-   "load": 25.0
-  },
   {
    "data": "2026-09-03",
    "hrv": 93.0,
@@ -2236,6 +2198,24 @@
    "atl": 0.0,
    "tsb": 3.7,
    "load": 0.0
+  },
+  {
+   "data": "2026-12-31",
+   "hrv": null,
+   "hrv7": 90,
+   "hrv_banda": [
+    92,
+    104
+   ],
+   "rhr": null,
+   "rhr_base": 47.1,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 3.6,
+   "atl": 0.0,
+   "tsb": 3.6,
+   "load": 0.0
   }
  ],
  "settimane": [
@@ -3271,7 +3251,7 @@
     "pace_s": null
    },
    {
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "pace_s": null
    }
   ],
