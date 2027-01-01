@@ -1,12 +1,21 @@
-# Digest — 2026-12-31
+# Digest — 2027-01-01
 
 ## Stato
 
 - Ultima corsa: 2026-11-20 — 4.8 km in 27' (5:41/km, FC 147)
-- Giorni dall'ultima corsa: 41
+- Giorni dall'ultima corsa: 42
 - Ultimi 7 giorni: 0 corse, 0.0 km, 0 min
 - Ultimi 28 giorni: 0 corse, 0.0 km, 0 min
 - Carico: CTL 10.2 / ATL 11.1 (rapporto 1.09)
+
+## Recupero
+
+- Prontezza oggi: 28/100 (rosso)
+- HRV: 59 ms (baseline 97)
+- HRV media 7 giorni: 78 ms, banda normale 93-104 (sotto)
+- FC a riposo: 53 bpm (+5.8 sulla media)
+- Sonno: 3.9 h
+- Consiglio: Giorno di riposo da piano, e ne hai bisogno: sonno e alimentazione al centro.
 
 ## Piano vs reale (ultime 4 settimane)
 
@@ -44,6 +53,9 @@ Trend ultime 3 vs 3 precedenti: +2.2%
 
 ## Segnalazioni
 
-- Ferm* da 41 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
+- Ferm* da 42 giorni: al rientro ripartire dal volume di due settimane fa, non da dove si era arrivati.
 - Settimana scorsa al 0% del piano: se si ripete, il piano va riscalato invece di accumulare arretrato.
+- Prontezza bassa oggi (28/100): Giorno di riposo da piano, e ne hai bisogno: sonno e alimentazione al centro.
+- FC a riposo +6 bpm sopra la media: possibile inizio di malanno, disidratazione o fatica.
+- Solo 3.9 ore di sonno.
 - HRV media della settimana sotto la tua banda normale: il recupero sta faticando da qualche giorno.
