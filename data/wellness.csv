@@ -1,5 +1,6 @@
 ﻿date,weight,restingHR,hrv,hrvSDNN,readiness,menstrualPhase,menstrualPhasePredicted,kcalConsumed,sleepSecs,sleepScore,sleepQuality,avgSleepingHR,soreness,fatigue,stress,mood,motivation,spO2,systolic,diastolic,hydration,hydrationVolume,bloodGlucose,lactate,bodyFat,abdomen,comments,injury,baevskySI,vo2max,steps,floorsClimbed,bedTime,wakeUpTime,respiration,carbohydrates,protein,fatTotal,locked,ctl,atl,rampRate,ctlLoad,atlLoad,Ride_eftp
-2027-01-01,,53,59.0,,,,,,14040,43.0,4,,,,,,,,,,,,,,,,,,,,5444,26,,,,,,,,3.5129895,0.018621545,-0.6371169,0.0,0.0,
+2027-01-02,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3.4303348,0.016142607,-0.6221268,0.0,0.0,
+2027-01-01,,54,59.0,,,,,,14040,43.0,4,,,,,,,,,,,,,,,,,,,,10631,54,,,,,,,,3.5129895,0.018621545,-0.6371169,0.0,0.0,
 2026-12-31,,52,68.0,,,,,,22505,71.0,3,,,,,,,,,,,,,,,,,,,,16141,79,,,,,,,,3.5976357,0.021481162,-0.6524687,0.0,0.0,
 2026-12-30,,47,103.0,,,,,,28740,92.0,1,,,,,,,,,,,,,,,,,,,,11258,38,,,,,,,,3.6843216,0.024779916,-0.66819024,0.0,0.0,
 2026-12-29,,50,,,,,,,,,,,,,,,,,,,,,,,,,,,,,3997,9,,,,,,,,3.7730963,0.028585244,-0.6842902,0.0,0.0,

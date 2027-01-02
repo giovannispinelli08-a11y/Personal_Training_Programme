@@ -1,5 +1,5 @@
 {
- "generato": "2027-01-01",
+ "generato": "2027-01-02",
  "zone": [
   "Z1",
   "Z2",
@@ -30,68 +30,33 @@
   ]
  ],
  "oggi": {
-  "data": "2027-01-01",
-  "prontezza": 28,
-  "livello": "rosso",
-  "ieri": 42,
-  "componenti": {
-   "hrv": {
-    "valore": 59.0,
-    "baseline": 97.0,
-    "z": -3.83,
-    "punti": 13.0,
-    "peso": 0.35
-   },
-   "rhr": {
-    "valore": 53.0,
-    "baseline": 47.2,
-    "delta": 5.8,
-    "z": 2.63,
-    "punti": 31.0,
-    "peso": 0.2
-   },
-   "sonno": {
-    "ore": 3.9,
-    "score": 43.0,
-    "punti": 46.0,
-    "peso": 0.25
-   }
-  },
+  "data": "2027-01-02",
+  "prontezza": null,
+  "livello": null,
+  "ieri": 26,
+  "componenti": {},
   "hrv_settimana": {
    "media7": 78,
    "banda": [
-    93,
-    104
+    92,
+    103
    ],
    "stato": "sotto"
   },
-  "seduta": null,
-  "consiglio": "Giorno di riposo da piano, e ne hai bisogno: sonno e alimentazione al centro.",
+  "seduta": {
+   "tipo": "facile",
+   "disciplina": "corsa",
+   "minuti": "30",
+   "fc_min": "136",
+   "fc_max": "156",
+   "note": ""
+  },
+  "consiglio": "Dati di recupero insufficienti: segui il piano e le sensazioni.",
   "note": [
-   "FC a riposo +6 bpm sopra la media: possibile inizio di malanno, disidratazione o fatica.",
-   "Solo 3.9 ore di sonno.",
    "HRV media della settimana sotto la tua banda normale: il recupero sta faticando da qualche giorno."
   ]
  },
  "giornaliero": [
-  {
-   "data": "2026-09-04",
-   "hrv": 88.0,
-   "hrv7": 97,
-   "hrv_banda": [
-    89,
-    104
-   ],
-   "rhr": 46.0,
-   "rhr_base": 43.9,
-   "sonno_h": 7.5,
-   "sonno_score": 82.0,
-   "prontezza": 66,
-   "ctl": 5.2,
-   "atl": 6.8,
-   "tsb": -1.6,
-   "load": 0.0
-  },
   {
    "data": "2026-09-05",
    "hrv": 99.0,
@@ -2224,14 +2189,32 @@
     91,
     103
    ],
-   "rhr": 53.0,
+   "rhr": 54.0,
    "rhr_base": 47.2,
    "sonno_h": 3.9,
    "sonno_score": 43.0,
-   "prontezza": 28,
+   "prontezza": 26,
    "ctl": 3.5,
    "atl": 0.0,
    "tsb": 3.5,
+   "load": 0.0
+  },
+  {
+   "data": "2027-01-02",
+   "hrv": null,
+   "hrv7": 78,
+   "hrv_banda": [
+    88,
+    102
+   ],
+   "rhr": null,
+   "rhr_base": 47.6,
+   "sonno_h": null,
+   "sonno_score": null,
+   "prontezza": null,
+   "ctl": 3.4,
+   "atl": 0.0,
+   "tsb": 3.4,
    "load": 0.0
   }
  ],
@@ -3268,7 +3251,7 @@
     "pace_s": null
    },
    {
-    "data": "2027-01-01",
+    "data": "2027-01-02",
     "pace_s": null
    }
   ],
